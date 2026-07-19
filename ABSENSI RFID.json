@@ -1,0 +1,862 @@
+[
+    {
+        "id": "f726fed16832ae32",
+        "type": "tab",
+        "label": "RFID",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "3aa5bf2e60168b00",
+        "type": "ui_group",
+        "name": "PENDAFTARAN",
+        "tab": "4ec60590cb415c92",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "4ec60590cb415c92",
+        "type": "ui_tab",
+        "name": "ABSENSI RFID",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "11013f7c541dbb0d",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "d7a45042c232fcd4",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "localhost",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "309fe68ae74569c8",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "10.145.81.34",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "bd7c49e673c57a5d",
+        "type": "ui_tab",
+        "name": "LOGIN",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "3e18f50bd55d7ca0",
+        "type": "ui_group",
+        "name": "LOGIN ADMIN",
+        "tab": "bd7c49e673c57a5d",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "de2172c36751e47b",
+        "type": "json",
+        "z": "f726fed16832ae32",
+        "name": "",
+        "property": "payload",
+        "action": "obj",
+        "pretty": false,
+        "x": 250,
+        "y": 40,
+        "wires": [
+            [
+                "93e05537b7c2cedb"
+            ]
+        ]
+    },
+    {
+        "id": "7473b51926803a06",
+        "type": "csv",
+        "z": "f726fed16832ae32",
+        "name": "",
+        "sep": ";",
+        "hdrin": "",
+        "hdrout": "none",
+        "multi": "one",
+        "ret": "\\n",
+        "temp": "uid,nama,npm,kelas",
+        "skip": "0",
+        "strings": true,
+        "include_empty_strings": "",
+        "include_null_values": "",
+        "x": 1610,
+        "y": 40,
+        "wires": [
+            [
+                "b534f72c3080699b"
+            ]
+        ]
+    },
+    {
+        "id": "7e8e5e1b5bb7557f",
+        "type": "function",
+        "z": "f726fed16832ae32",
+        "name": "reset",
+        "func": "flow.set(\"registerMode\", false);\nflow.set(\"registerData\", null);\nflow.set(\"dataDaftar\", null);\n\n// Kirim ke ESP32 dan Dashboard\nnode.send([\n    {\n        topic: \"rfid/status\",\n        payload: \"daftar_berhasil\"\n    },\n    {\n        payload: \"✅ Kartu berhasil didaftarkan\"\n    }\n]);\n\n// Hilangkan status setelah 3 detik\nsetTimeout(() => {\n    node.send([\n        null,\n        {\n            payload: \"\"\n        }\n    ]);\n}, 3000);\n\nreturn null;",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2090,
+        "y": 40,
+        "wires": [
+            [
+                "84c955df04f328bd"
+            ],
+            [
+                "0368c8098418c476"
+            ]
+        ]
+    },
+    {
+        "id": "e74a8bc9e2474f20",
+        "type": "switch",
+        "z": "f726fed16832ae32",
+        "name": "",
+        "property": "registerMode",
+        "propertyType": "flow",
+        "rules": [
+            {
+                "t": "true"
+            },
+            {
+                "t": "else"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 570,
+        "y": 40,
+        "wires": [
+            [
+                "42899519213d2c40"
+            ],
+            [
+                "c98be1aeb99fb581"
+            ]
+        ]
+    },
+    {
+        "id": "c98be1aeb99fb581",
+        "type": "function",
+        "z": "f726fed16832ae32",
+        "name": "absensi",
+        "func": "// simpan UID hasil scan RFID\n\nlet uid = msg.payload.uid;\n\nflow.set(\"uidScan\", uid);\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 780,
+        "y": 180,
+        "wires": [
+            [
+                "c2e483bdb3429fda",
+                "10e0f836604eae0c"
+            ]
+        ]
+    },
+    {
+        "id": "c2e483bdb3429fda",
+        "type": "file in",
+        "z": "f726fed16832ae32",
+        "name": "",
+        "filename": "C:\\Users\\HP\\RFID\\mahasiswa.csv",
+        "filenameType": "str",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 1040,
+        "y": 180,
+        "wires": [
+            [
+                "56c3dfa71dfe5ab7"
+            ]
+        ]
+    },
+    {
+        "id": "56c3dfa71dfe5ab7",
+        "type": "function",
+        "z": "f726fed16832ae32",
+        "name": "CARI UID",
+        "func": "// ambil UID hasil scan\nlet uidScan = flow.get(\"uidScan\");\n\n// isi file CSV\nlet isiCSV = msg.payload;\n\nif (!isiCSV) {\n    node.warn(\"Database kartu kosong\");\n    return null;\n}\n\n// pecah menjadi baris\nlet baris = isiCSV.split(\"\\n\");\n\n// hapus header\nbaris.shift();\n\nlet user = null;\n\n// cari UID\nfor (let i = 0; i < baris.length; i++) {\n\n    let kolom = baris[i].split(\";\");\n\n    node.warn(\"UID CSV = \" + kolom[0]);\n\n    if (kolom[0].trim() == uidScan.trim()) {\n\n        user = {\n            uid: kolom[0],\n            nama: kolom[1],\n            npm: kolom[2],\n            kelas: kolom[3]\n        };\n\n        break;\n    }\n}\nnode.warn(user);\n// jika kartu tidak terdaftar\nif (!user) {\n\n    msg.topic = \"rfid/status\";\n    msg.payload = \"ditolak\";\n\n    return [null, msg];\n}\n\n// jika kartu ditemukan\nlet waktu = new Date();\n\nmsg.payload = {\n    uid: user.uid,\n    nama: user.nama,\n    npm: user.npm,\n    kelas: user.kelas,\n    tanggal:\n        waktu.getFullYear() + \"-\" +\n        String(waktu.getMonth()+1).padStart(2,\"0\") + \"-\" +\n        String(waktu.getDate()).padStart(2,\"0\"),\n\n    waktu:\n        String(waktu.getHours()).padStart(2,\"0\") + \":\" +\n        String(waktu.getMinutes()).padStart(2,\"0\") + \":\" +\n        String(waktu.getSeconds()).padStart(2,\"0\")\n};\n\n// Output 1 = ke CSV absensi\n// Output 2 = kosong\nreturn [msg, null];",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1300,
+        "y": 180,
+        "wires": [
+            [
+                "8d9d3f0a62d42112",
+                "36704aa8c92af0d8"
+            ],
+            [
+                "03c70fb2cbcdd44a",
+                "2d2450ecb84711aa"
+            ]
+        ]
+    },
+    {
+        "id": "8d9d3f0a62d42112",
+        "type": "csv",
+        "z": "f726fed16832ae32",
+        "name": "",
+        "sep": ";",
+        "hdrin": false,
+        "hdrout": "none",
+        "multi": "one",
+        "ret": "\\n",
+        "temp": "uid,nama,npm,kelas,tanggal,waktu",
+        "skip": "0",
+        "strings": true,
+        "include_empty_strings": "",
+        "include_null_values": "",
+        "x": 1470,
+        "y": 180,
+        "wires": [
+            [
+                "8c89334cd8e7619c"
+            ]
+        ]
+    },
+    {
+        "id": "b534f72c3080699b",
+        "type": "file",
+        "z": "f726fed16832ae32",
+        "name": "",
+        "filename": "C:\\Users\\HP\\RFID\\mahasiswa.csv",
+        "filenameType": "str",
+        "appendNewline": true,
+        "createDir": false,
+        "overwriteFile": "false",
+        "encoding": "utf8",
+        "x": 1840,
+        "y": 40,
+        "wires": [
+            [
+                "7e8e5e1b5bb7557f"
+            ]
+        ]
+    },
+    {
+        "id": "a12afdc517729d17",
+        "type": "debug",
+        "z": "f726fed16832ae32",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 260,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "3ce93ae05ae293ac",
+        "type": "debug",
+        "z": "f726fed16832ae32",
+        "name": "debug 5",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 560,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "1d53740f93ac2497",
+        "type": "ui_form",
+        "z": "f726fed16832ae32",
+        "name": "register",
+        "label": "",
+        "group": "3aa5bf2e60168b00",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "options": [
+            {
+                "label": "NAMA",
+                "value": "nama",
+                "type": "text",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "NPM",
+                "value": "npm",
+                "type": "number",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "KELAS",
+                "value": "kelas",
+                "type": "text",
+                "required": true,
+                "rows": null
+            }
+        ],
+        "formValue": {
+            "nama": "",
+            "npm": "",
+            "kelas": ""
+        },
+        "payload": "",
+        "submit": "DAFTAR",
+        "cancel": "BATAL",
+        "topic": "topic",
+        "topicType": "msg",
+        "splitLayout": "",
+        "className": "",
+        "x": 1180,
+        "y": 460,
+        "wires": [
+            [
+                "362db43640bdafad"
+            ]
+        ]
+    },
+    {
+        "id": "362db43640bdafad",
+        "type": "function",
+        "z": "f726fed16832ae32",
+        "name": "function 6",
+        "func": "flow.set(\"mode\", \"register\");\n\nflow.set(\"registerData\", {\n    nama: msg.payload.nama,\n    npm: msg.payload.npm,\n    kelas: msg.payload.kelas\n});\n\nflow.set(\"registerMode\", true);\n\nmsg.payload = \"Silakan tempelkan kartu RFID\";\n\nreturn msg;",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1380,
+        "y": 460,
+        "wires": [
+            [
+                "62263d1fc41b922f",
+                "0368c8098418c476"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "0368c8098418c476",
+        "type": "ui_text",
+        "z": "f726fed16832ae32",
+        "group": "3aa5bf2e60168b00",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Status : ",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1620,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "584682480c0ddb9a",
+        "type": "debug",
+        "z": "f726fed16832ae32",
+        "name": "debug 7",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 940,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "62263d1fc41b922f",
+        "type": "debug",
+        "z": "f726fed16832ae32",
+        "name": "debug 8",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1620,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "42899519213d2c40",
+        "type": "function",
+        "z": "f726fed16832ae32",
+        "name": "register",
+        "func": "\n// ambil data pendaftar\nlet data = flow.get(\"registerData\");\nnode.warn(data);\n\nif (!data) {\n    node.warn(\"Data pendaftar kosong\");\n    return null;\n}\n\nlet sekarang = new Date();\n\nlet tanggal =\n    sekarang.getFullYear() + \"-\" +\n    String(sekarang.getMonth()+1).padStart(2,\"0\") + \"-\" +\n    String(sekarang.getDate()).padStart(2,\"0\");\n\nlet waktu =\n    String(sekarang.getHours()).padStart(2,\"0\") + \":\" +\n    String(sekarang.getMinutes()).padStart(2,\"0\") + \":\" +\n    String(sekarang.getSeconds()).padStart(2,\"0\");\n\nmsg.payload = {\n    uid: msg.payload.uid,\n    nama: data.nama,\n    npm: data.npm,\n    kelas: data.kelas\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 780,
+        "y": 40,
+        "wires": [
+            [
+                "584682480c0ddb9a",
+                "4c0afecb048484eb"
+            ]
+        ]
+    },
+    {
+        "id": "8c89334cd8e7619c",
+        "type": "file",
+        "z": "f726fed16832ae32",
+        "name": "",
+        "filename": "C:\\Users\\HP\\RFID\\absensi.csv",
+        "filenameType": "str",
+        "appendNewline": true,
+        "createDir": false,
+        "overwriteFile": "false",
+        "encoding": "utf8",
+        "x": 1690,
+        "y": 180,
+        "wires": [
+            [
+                "2d2286756d68c1c1"
+            ]
+        ]
+    },
+    {
+        "id": "10e0f836604eae0c",
+        "type": "debug",
+        "z": "f726fed16832ae32",
+        "name": "debug 9",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 980,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "93e05537b7c2cedb",
+        "type": "function",
+        "z": "f726fed16832ae32",
+        "name": "function 7",
+        "func": "node.warn(\"Sebelum Switch = \" + flow.get(\"registerMode\"));\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 40,
+        "wires": [
+            [
+                "e74a8bc9e2474f20",
+                "3ce93ae05ae293ac"
+            ]
+        ]
+    },
+    {
+        "id": "36704aa8c92af0d8",
+        "type": "debug",
+        "z": "f726fed16832ae32",
+        "name": "debug 10",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 1480,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "03c70fb2cbcdd44a",
+        "type": "mqtt out",
+        "z": "f726fed16832ae32",
+        "name": "ditolak",
+        "topic": "rfid/status",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "309fe68ae74569c8",
+        "x": 1470,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "b0b4fc9892949327",
+        "type": "mqtt out",
+        "z": "f726fed16832ae32",
+        "name": "berhasil",
+        "topic": "rfid/status",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "309fe68ae74569c8",
+        "x": 2100,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "2d2286756d68c1c1",
+        "type": "function",
+        "z": "f726fed16832ae32",
+        "name": "function 8",
+        "func": "msg.topic = \"rfid/status\";\nmsg.payload = \"berhasil\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1920,
+        "y": 180,
+        "wires": [
+            [
+                "b0b4fc9892949327"
+            ]
+        ]
+    },
+    {
+        "id": "2d2450ecb84711aa",
+        "type": "debug",
+        "z": "f726fed16832ae32",
+        "name": "debug 11",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 1480,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "a723b77b671418b7",
+        "type": "mqtt in",
+        "z": "f726fed16832ae32",
+        "name": "",
+        "topic": "rfid/uid",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "309fe68ae74569c8",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 90,
+        "y": 40,
+        "wires": [
+            [
+                "a12afdc517729d17",
+                "de2172c36751e47b"
+            ]
+        ]
+    },
+    {
+        "id": "84c955df04f328bd",
+        "type": "mqtt out",
+        "z": "f726fed16832ae32",
+        "name": "",
+        "topic": "rfid/status",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "309fe68ae74569c8",
+        "x": 2300,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "2fa0b2acfeb8b32e",
+        "type": "file in",
+        "z": "f726fed16832ae32",
+        "name": "",
+        "filename": "C:\\Users\\HP\\RFID\\mahasiswa.csv",
+        "filenameType": "str",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 1180,
+        "y": 40,
+        "wires": [
+            [
+                "bf1987f68a2ce238"
+            ]
+        ]
+    },
+    {
+        "id": "bf1987f68a2ce238",
+        "type": "function",
+        "z": "f726fed16832ae32",
+        "name": "CARI UID",
+        "func": "// data yang akan didaftarkan\nlet dataBaru = flow.get(\"dataDaftar\");\n\n// isi file mahasiswa.csv\nlet isiCSV = msg.payload;\n\nif (!isiCSV) {\n    return [msg, null, null];\n}\n\nlet baris = isiCSV.split(\"\\n\");\n\n// hapus header\nbaris.shift();\n\nfor (let i = 0; i < baris.length; i++) {\n\n    if (baris[i].trim() == \"\") continue;\n\n    let kolom = baris[i].split(\";\");\n\n    if (kolom[0].trim() == dataBaru.uid.trim()) {\n\n        // Reset mode daftar\n        flow.set(\"registerMode\", false);\n        flow.set(\"registerData\", null);\n        flow.set(\"dataDaftar\", null);\n\n        // Kirim status ke ESP32\n        node.send([\n            null,\n            {\n                topic: \"rfid/status\",\n                payload: \"daftar_gagal\"\n            },\n            {\n                payload: \"❌ Kartu sudah terdaftar\"\n            }\n        ]);\n\n        // Hilangkan status setelah 3 detik\n        setTimeout(() => {\n            node.send([\n                null,\n                null,\n                {\n                    payload: \"\"\n                }\n            ]);\n        }, 3000);\n\n        return null;\n    }\n}\n\n// UID belum ada\nmsg.payload = dataBaru;\nreturn [msg, null, null];",
+        "outputs": 3,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1440,
+        "y": 40,
+        "wires": [
+            [
+                "7473b51926803a06"
+            ],
+            [
+                "3c3aad1b841d4a16"
+            ],
+            [
+                "0368c8098418c476"
+            ]
+        ]
+    },
+    {
+        "id": "3c3aad1b841d4a16",
+        "type": "mqtt out",
+        "z": "f726fed16832ae32",
+        "name": "",
+        "topic": "rfid/status",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "309fe68ae74569c8",
+        "x": 1620,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "4c0afecb048484eb",
+        "type": "function",
+        "z": "f726fed16832ae32",
+        "name": "function 9",
+        "func": "flow.set(\"dataDaftar\", msg.payload);\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 940,
+        "y": 40,
+        "wires": [
+            [
+                "2fa0b2acfeb8b32e"
+            ]
+        ]
+    }
+]
